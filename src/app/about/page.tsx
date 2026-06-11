@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { VALUES, TIMELINE, PARTNER_LOGOS, BRAND } from '@/lib/data'
 
 export default function AboutPage() {
@@ -48,7 +49,7 @@ export default function AboutPage() {
                 key={v.title}
                 className="bg-crunch-card border border-crunch-border rounded-xl p-6 sm:p-8 text-center card-hover"
               >
-                <div className="text-4xl mb-4">{v.icon}</div>
+                <Image src={v.image} alt={v.title} width={80} height={80} className="mx-auto mb-4" />
                 <h3 className="text-lg font-black text-white mb-2">{v.title}</h3>
                 <p className="text-sm text-crunch-muted leading-relaxed">{v.desc}</p>
               </div>

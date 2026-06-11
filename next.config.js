@@ -10,9 +10,10 @@ const nextConfig = {
         protocol: 'https',
         hostname: 'www.crunch.com',
       },
+
       {
         protocol: 'https',
-        hostname: 'i.pravatar.cc',
+        hostname: 'img.youtube.com',
       },
     ],
   },

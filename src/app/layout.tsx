@@ -20,6 +20,15 @@ export const metadata: Metadata = {
   openGraph: {
     images: [BRAND.ogImage],
   },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon-196x196.png', sizes: '196x196', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/favicon-196x196.png', sizes: '196x196' },
+    ],
+  },
 }
 
 export default function RootLayout({

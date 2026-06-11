@@ -9,7 +9,7 @@ export default function HomePage() {
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${BRAND.ogImage})` }}
+          style={{ backgroundImage: `url(${BRAND.heroImage})` }}
         />
         <div className="absolute inset-0 bg-black/70" />
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
@@ -239,6 +239,57 @@ export default function HomePage() {
                   ))}
                 </div>
                 <p className="text-sm text-white/80 leading-relaxed">&ldquo;{t.text}&rdquo;</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-crunch-dark py-20 lg:py-28">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-4">
+              See Crunch in <span className="text-gradient">Action</span>
+            </h2>
+            <p className="text-crunch-muted text-lg max-w-2xl mx-auto">
+              Experience the energy, the community, and the #NoJudgments vibe.
+            </p>
+          </div>
+          <div className="aspect-video rounded-xl overflow-hidden border border-crunch-border">
+            <iframe
+              src={`https://www.youtube.com/embed/${BRAND.videoId}`}
+              width="100%"
+              height="100%"
+              style={{ minHeight: 400 }}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              title="Crunch Fitness Experience"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-crunch-black py-20 lg:py-28">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-4">
+              Our <span className="text-gradient">Facility</span>
+            </h2>
+            <p className="text-crunch-muted text-lg max-w-2xl mx-auto">
+              Premium equipment, clean spaces, and an atmosphere built for results.
+            </p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {BRAND.galleryImages.map((img) => (
+              <div key={img.alt} className="relative aspect-[4/3] rounded-xl overflow-hidden border border-crunch-border group">
+                <Image
+                  src={img.src}
+                  alt={img.alt}
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  sizes="(max-width: 768px) 50vw, 25vw"
+                />
+                <div className="absolute inset-0 bg-crunch-black/0 group-hover:bg-crunch-black/30 transition-all" />
               </div>
             ))}
           </div>
